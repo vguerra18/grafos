@@ -52,7 +52,3 @@ gcc -Wall -Wextra -std=gnu11 -o vinicius_mariano_fundamentosgrafos vinicius_mari
 ```bash
 dot -Tpng TRAB2/grafo.dot -o TRAB2/grafo.png
 ```
-
-## Contato
-
-Para dúvidas ou melhorias, edite o repositório adicionando descrições mais detalhadas das funcionalidades e exemplos de uso.
